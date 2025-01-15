@@ -28,6 +28,7 @@ If the setup is correct, the bot will connect to Discord and become active on yo
 If you want to use the bot's music-playing commands:
 
 Ffmpeg is included in this repo. but you just need to change it to your directory:
-Troubleshooting
+![](https://linharteum.cz/tutor.png)
+## Troubleshooting
 If the bot doesn't start, ensure the .env file is configured correctly.
 Check the terminal for error messages and verify that all required libraries are installed.
