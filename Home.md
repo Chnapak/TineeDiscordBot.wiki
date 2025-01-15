@@ -12,7 +12,7 @@ Create a .env file in the root directory of the project.
 Add the following keys to the file:
 DISCORD_TOKEN=Your_Discord_Bot_Token
 OPENAI_API_KEY=Your_OpenAI_API_Key
-Replace Your_Discord_Bot_Token with your bot token from the Discord Developer Portal.
+Replace Your_Discord_Bot_Token with your bot token from the [Discord Developer Portal](https://discord.com/developers/applications).
 Replace Your_OpenAI_API_Key with your API key from [OpenAI](https://platform.openai.com/).
 ## 3. Adding the Bot to Your Server
 Go to the Installation section in the Discord Developer Portal.
