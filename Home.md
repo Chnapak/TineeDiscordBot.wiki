@@ -27,8 +27,7 @@ If the setup is correct, the bot will connect to Discord and become active on yo
 ## 5. Music Features (Optional)
 If you want to use the bot's music-playing commands:
 
-Download and install ffmpeg from [FFmpeg.org](https://ffmpeg.org/).
-Add the ffmpeg executable to your system's PATH or specify its location in the code where FFmpegPCMAudio is initialized.
+Ffmpeg is included in this repo. but you just need to change it to your directory:
 Troubleshooting
 If the bot doesn't start, ensure the .env file is configured correctly.
 Check the terminal for error messages and verify that all required libraries are installed.
