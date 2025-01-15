@@ -98,6 +98,17 @@ Details:
 Removes the specified command from the disabled_commands list.
 If the command is not disabled or doesn't exist, the bot notifies the user.
 ***
+
+#### 12. Custom Bot Behavior
+
+Messages Containing "Tinee":
+
+If a user mentions "tinee" in their message, the bot uses OpenAI's GPT-4 API to generate a response.
+
+Tracks conversations per user using `user_chats` to maintain context.
+
+***
+
 #### Music Queue Management Details
 
 Adding Songs: Each /play command adds the song to the global song queue.
